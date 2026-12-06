@@ -60,7 +60,6 @@ based_in:   Ramanathapuram, Tamil Nadu, India
 | Cloud round trips added latency to high-frequency live data | Python edge decision engine with WebSockets and instant rolling metrics | [**PulseIQ**](https://github.com/KarthiKeyanZz/pulseiq) |
 | Threat data is only useful if it is analyzed as it arrives | ML anomaly detection and LLM attack analysis on a live WebSocket dashboard | [**AthenaCore**](https://github.com/KarthiKeyanZz/athenacore) |
 | Replayed refresh tokens and silently overwritten updates | Rotating token families with reuse detection, and optimistic concurrency via `ETag` / `If-Match` | [**SnipVault**](https://github.com/KarthiKeyanZz/snipvault) |
-| Manual releases were slow and error-prone | Automated CI/CD pipelines to Azure for safe, repeatable deployments | **Stackly** |
 | Chatbots need answers grounded in real documents | LLM chatbot with Retrieval-Augmented Generation for context-aware responses | **Codec Technologies** |
 
 <h2 align="center"><img src="assets/h_hobbies.gif" width="100%" alt="Hobbies" /></h2>
